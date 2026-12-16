@@ -27,7 +27,7 @@
     "@types/nodemailer": "^6.4.17",
     "@types/pg": "^8.11.10",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.3"
+    "typescript": "5.9.3"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
